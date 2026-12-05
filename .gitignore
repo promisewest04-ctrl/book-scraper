@@ -1,0 +1,14 @@
+# Python cache and virtual environments
+pycache/
+*.py[cod]
+.venv/
+venv/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Generated data and chart files
+books.csv
+cheap_books.csv
+*.png
