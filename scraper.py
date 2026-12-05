@@ -1,7 +1,5 @@
 """Build a Python scraper that extracts book information from the website and saves it into a CSV file"""
-from itertools import groupby
 
-# Connect to the website using Requests
 import requests
 from bs4 import BeautifulSoup
 import csv
